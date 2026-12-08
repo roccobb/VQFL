@@ -1,6 +1,6 @@
 # Experiments for VQFL
 
-This repository contains the experiments associated with the paper submitted to the **International Conference on Intelligent computing and Its emerging Application 2025 (ICEA 2025)** conference, which is currently under review.
+This repository contains the experiments associated with the paper published in the proceedings of the **International Conference on Intelligent Computing and Its Emerging Applications 2025 (ICEA 2025)**, which received the Best Paper Award. The paper is available at https://doi.org/10.1145/3803817.3803821.
 
 ## Repository Structure
 
